@@ -1,19 +1,6 @@
-# Sistema Bancário Simples
+# Sistema Bancário Simples (Python)
 
-Este é um projeto de sistema bancário simples em Python, onde os usuários podem realizar operações como depósito, saque, visualizar extrato e sair.
-
-## Funcionalidades
-
-- [x] Depósito
-- [x] Saque
-- [x] Extrato
-- [x] Sair
-
-## Uso
-
-1. Execute o programa.
-2. Escolha uma opção do menu.
-3. Siga as instruções para realizar a operação desejada.
+Sistema bancário simples em Python com depósito, saque, extrato e sair.
 
 ## Menu
 
@@ -23,9 +10,16 @@ Este é um projeto de sistema bancário simples em Python, onde os usuários pod
 [3] Extrato
 [0] Sair
 =>>
+```
 
+## Como executar
 
-## Autores
+```bash
+git clone https://github.com/eduardopetrocchi/banking-system-python-simple.git
+cd banking-system-python-simple
+python desafioDIO.py
+```
 
-- [@eduardopetrocchi](https://www.github.com/eduardopetrocchi)
+## Autor
 
+[Eduardo Petrocchi](https://github.com/eduardopetrocchi)
